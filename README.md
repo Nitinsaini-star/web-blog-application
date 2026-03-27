@@ -51,8 +51,8 @@ A full-stack blog application built with React, Node.js, Express, and MongoDB, f
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd yayblog
+   git clone https://github.com/Nitinsaini-star/web-blog-application.git
+   cd web-blog-application
    ```
 
 2. **Install backend dependencies**
@@ -125,7 +125,7 @@ A full-stack blog application built with React, Node.js, Express, and MongoDB, f
 ## Project Structure
 
 ```
-yayblog/
+web-blog-application/
 ├── backend/
 │   ├── models/          # MongoDB models
 │   ├── routes/          # API routes
