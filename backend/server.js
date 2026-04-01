@@ -7,6 +7,7 @@ require('dotenv').config();
 
 const authRoutes = require('./routes/auth');
 const blogRoutes = require('./routes/blog');
+const adminRoutes = require('./routes/admin');
 
 const app = express();
 
@@ -23,7 +24,7 @@ app.use(limiter);
 // CORS configuration
 app.use(cors({
   origin: process.env.NODE_ENV === 'production' 
-    ? 'https://your-production-domain.com' 
+    ? ['https://yayblog-frontend.vercel.app', 'https://yayblog.vercel.app']
     : 'http://localhost:3000',
   credentials: true
 }));
@@ -43,6 +44,7 @@ mongoose.connect(process.env.MONGODB_URI, {
 // Routes
 app.use('/api/auth', authRoutes);
 app.use('/api/blog', blogRoutes);
+app.use('/api/admin', adminRoutes);
 
 // Health check route
 app.get('/api/health', (req, res) => {
